@@ -27,7 +27,7 @@ export default defineConfig({
 				{
 					icon: 'discord',
 					label: 'Discord',
-					href: 'https://discord.gg/ZZDAyUC9a4',
+					href: 'https://discord.gg/FTFvhBGPzd',
 				},
 			],
 			editLink: {
@@ -59,6 +59,7 @@ export default defineConfig({
 						{ label: 'Overview', slug: 'features' },
 						{ label: 'Desktop shortcuts', slug: 'features/shortcuts' },
 						{ label: 'Startup batch script', slug: 'features/startup-script' },
+						{ label: 'Jump into action', slug: 'features/jump-into-action' },
 						{ label: 'SalsaSteam', slug: 'features/salsasteam' },
 						{ label: 'Change wallpaper', slug: 'features/wallpaper' },
 					],
@@ -67,7 +68,7 @@ export default defineConfig({
 					label: 'Getting over obstacles',
 					collapsed: false,
 					items: [
-						{ label: 'Choosing saving a file or folder', slug: 'obstacles/choosing-a-file' },
+						{ label: 'Choosing a file or folder', slug: 'obstacles/choosing-a-file' },
 						{ label: 'Gamepad issues', slug: 'obstacles/gamepad' },
 					],
 				},
