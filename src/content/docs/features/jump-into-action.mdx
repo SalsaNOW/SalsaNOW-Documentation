@@ -1,0 +1,51 @@
+---
+title: Jump into action
+description: Start a program or a Steam game after SalsaNOW finishes setting up the session.
+tableOfContents: false
+---
+
+import { Steps } from '@astrojs/starlight/components';
+import Shot from '../../../components/Shot.astro';
+
+SalsaNOW can start one thing for you after it finishes setting up the session. Pick a program, or pick a Steam game. It starts on the desktop, after the desktop is ready.
+
+<Steps>
+
+1. Open the Start menu and choose **SalsaNOW Settings**.
+
+   <Shot
+   	src="/images/start-menu-settings.png"
+   	alt="Start menu with SalsaNOW Settings highlighted"
+   	caption="SalsaNOW Settings in the Start menu"
+   />
+
+2. Open **Apps**, then **Startup**.
+
+   <Shot
+   	src="/images/settings-home.jpg"
+   	alt="SalsaNOW Settings home page with Apps in the sidebar"
+   	caption="Apps is in the sidebar"
+   />
+
+   <Shot
+   	src="/images/settings-apps.jpg"
+   	alt="Apps page with Startup highlighted"
+   	caption="Open Startup"
+   />
+
+3. Scroll to **Jump into action** and turn it on.
+
+4. Under **Launch**, choose **Program** or **Steam game**.
+
+   - **Program** — choose an `.exe`, `.lnk`, or `.url`. SalsaNOW starts a program with its folder as the working directory, and opens a shortcut the same way double-clicking it does.
+   - **Steam game** — type a game name or Steam app ID, then pick the game. SalsaNOW starts it with a `steam://run/` link.
+
+5. Start a new GeForce NOW session. SalsaNOW starts the target after it finishes setting up.
+
+</Steps>
+
+## Steam games
+
+A Steam game opens after SalsaNOW finishes setting up the desktop. If normal Steam is present, SalsaNOW waits 2 seconds before opening the game link. With SalsaSteam, it waits 5 seconds so the 64-bit client is ready. If neither is present, SalsaNOW logs a warning and opens the game link anyway.
+
+If no program or game is selected, or the chosen program is not at that path, SalsaNOW logs a warning and does not start it.
