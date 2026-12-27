@@ -4,12 +4,16 @@ description: Turn on the 64-bit Steam client for newer Steam features and games 
 tableOfContents: false
 ---
 
-import { Steps } from '@astrojs/starlight/components';
+import { Aside, Steps } from '@astrojs/starlight/components';
 import Shot from '../../../components/Shot.astro';
 
 SalsaSteam is a 64-bit Steam client. Use it for the latest Steam features, and for games that need 64-bit Steam to run. That includes Deadlock, Counter-Strike 2, Denuvo games and much more.
 
 By default the NVIDIA 32-bit Steam client is provided for compatibility reasons.
+
+On every ZNOW start, SalsaNOW downloads and updates SalsaSteam in the background, even when 64-bit Steam is off. It starts after normal Steam has started. The first install downloads about 750 MB and takes 1.5 GB of space. On a fast connection it is usually ready in under a minute.
+
+The **SalsaSteam 64-bit** desktop icon appears once SalsaSteam is installed. It also appears when the install fails, so you can open it and try again.
 
 <Steps>
 
@@ -49,15 +53,25 @@ By default the NVIDIA 32-bit Steam client is provided for compatibility reasons.
    	caption="SalsaSteam is on"
    />
 
-4. Start a new GeForce NOW session. SalsaSteam takes effect then, not in the session you are already in.
+4. Start a new GeForce NOW session. SalsaSteam takes effect at the next ZNOW start, not in the session you are already in. To open it now, use **Restart Steam** or the **SalsaSteam 64-bit** icon.
 
 </Steps>
 
+<Aside type="note" title="Persistent storage">
+
+Without persistent storage, GeForce NOW keeps nothing between sessions. The **64-bit Steam (SalsaSteam)** setting is lost when the session ends, and SalsaSteam downloads again in every session. To use 64-bit Steam without the add-on, turn it on and then use **Restart Steam** or the **SalsaSteam 64-bit** icon in the same session.
+
+</Aside>
+
 ## This session only
 
-The desktop also has a **SalsaSteam 64-bit** icon. Double-click it to open the 64-bit client in the session you are in now.
+The desktop has a **SalsaSteam 64-bit** icon. Double-click it to open the 64-bit client in the session you are in now, whatever **64-bit Steam (SalsaSteam)** is set to. If SalsaSteam is not installed yet, a window shows the download and install first. If the install fails, a message says why and leaves Steam as it is.
 
-That does not change the default. The next session still uses whatever **64-bit Steam (SalsaSteam)** is set to in SalsaNOW Settings.
+You can also right-click the desktop and choose **Restart Steam**. With 64-bit Steam on, it installs SalsaSteam if it is missing, then starts the 64-bit client. With 64-bit Steam off, it restarts normal Steam. If the install fails, Restart Steam starts normal Steam instead and says why.
+
+Neither changes the default. The next ZNOW start still uses whatever **64-bit Steam (SalsaSteam)** is set to in SalsaNOW Settings. A **SalsaSteam 64-bit** icon you delete stays deleted.
+
+Install errors are written to `I:\Apps\SalsaNOW\SalsaNOW.log`.
 
 <Shot
 	src="/images/salsasteam-desktop-icon.png"
